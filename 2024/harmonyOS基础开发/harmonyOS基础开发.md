@@ -1,5 +1,5 @@
 # harmonyOS: 基础开发
-若开发跨平台应用可[使用ArkUI-X](https://gitcode.com/arkui-x)进行开发，支持OpenHarmony、HarmonyOS、Android、 iOS。
+若开发跨平台应用可[使用ArkUI-X](https://gitcode.com/arkui-x)进行开发，支持OpenHarmony、HarmonyOS、Android、 iOS。[ReactNative鸿蒙可在这里查看文档](https://gitcode.com/CPF-RN/ohos_react_native)
 
 ## 项目目录结构（Stage模型）
 
@@ -526,3 +526,4 @@ ohpm intsall xxx
 * `@pura/picker_utils`: harmony-utils拆分出来的一个子库，包含PickerUtil、PhotoHelper、ScanUtil
 * `@hadss/dialoghub`: 弹框库，已暂停维护
 * `@ohos/mpchart`: 图表库
+
